@@ -1,0 +1,13 @@
+name: GojoGem
+version: '1.0'
+main: gojo.gem.GojoGemPlugin
+api-version: '1.21'
+description: Gojo Limitless gem with Hollow Purple, Limitless Blink and Domain Expansion
+commands:
+  gojogem:
+    description: Give Gojo gems or reload the config
+    usage: /gojogem <give [tier] [player] | reload>
+    permission: gojogem.admin
+permissions:
+  gojogem.admin:
+    default: op
